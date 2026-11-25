@@ -366,9 +366,10 @@ export default function App() {
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-col justify-between gap-8 border-b border-white/15 pb-8 sm:flex-row sm:items-center"><Brand/><div className="flex flex-wrap gap-5 text-sm font-semibold"><a className="hover:text-white" href="#learn">Timeshare education</a><a className="hover:text-white" href="#compare">Our Orlando trip</a><a className="hover:text-white" href="/privacy.html">Privacy</a><a className="hover:text-white" href="/terms.html">Terms</a></div></div>
         <p className="mt-6 max-w-4xl text-xs leading-relaxed text-slate-400">No Time to Share is an independent travel education and referral website. We may earn compensation through Travorium referrals. Membership fees and booking conditions apply. Hotel prices, availability and potential savings vary. This website does not sell or finance timeshares.</p>
-        <p className="mt-5 text-xs text-slate-500">© {new Date().getFullYear()} No Time to Share. Travel well, decide wisely.</p>
+        <p className="mt-5 text-xs text-slate-500">© {new Date().getFullYear()} No Time to Share. Travel well, decide wisely. Created by <a href="https://www.travelprox.com/" className="text-amber-300 hover:underline">Travel Pro X</a>.</p>
       </div>
     </footer>
+    {!quizOpen && <a href="https://www.travelprox.com/" target="_blank" rel="noopener noreferrer" className="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 rounded-full border border-amber-400/60 bg-[#002F6C] px-3 py-2 text-[11px] font-semibold text-white shadow-lg" style={{ bottom: "max(1rem, env(safe-area-inset-bottom))" }}><Plane size={14} className="text-amber-300" aria-hidden="true"/><span>Created by <strong className="text-amber-300">Travel Pro X</strong></span></a>}
     {quizOpen && <QuizModal onClose={() => setQuizOpen(false)}/>}
   </div>;
 }
